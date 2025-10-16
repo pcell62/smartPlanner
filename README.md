@@ -9,14 +9,14 @@ An AI-powered task planning application that breaks down your goals into actiona
 
 ## ✨ Features
 
-- **🤖 AI-Powered Planning**: Uses Google Gemini AI to intelligently break down goals into actionable tasks
-- **📅 Timeline Estimation**: Provides realistic deadlines and duration estimates for each task
-- **🔗 Dependency Tracking**: Identifies task dependencies to help you sequence work properly
-- **📊 Priority Assignment**: Automatically assigns priority levels (high, medium, low) to tasks
-- **💾 Persistent Storage**: Save and manage multiple plans with SQLite database
-- **📱 Beautiful UI**: Modern, responsive interface built with Tailwind CSS
-- **📥 Export Plans**: Download your task plans as Markdown files
-- **✅ Progress Tracking**: Update task status (pending, in-progress, completed)
+- **AI-Powered Planning**: Uses Google Gemini AI to intelligently break down goals into actionable tasks
+- **Timeline Estimation**: Provides realistic deadlines and duration estimates for each task
+- **Dependency Tracking**: Identifies task dependencies to help you sequence work properly
+- **Priority Assignment**: Automatically assigns priority levels (high, medium, low) to tasks
+- **Persistent Storage**: Save and manage multiple plans with SQLite database
+- **Beautiful UI**: Modern, responsive interface built with Tailwind CSS
+- **Export Plans**: Download your task plans as Markdown files
+- **Progress Tracking**: Update task status (pending, in-progress, completed)
 
 ## 🚀 Quick Start
 
@@ -24,14 +24,14 @@ An AI-powered task planning application that breaks down your goals into actiona
 
 - Node.js 18+ installed
 - pnpm package manager
-- Google Gemini API key ([Get one here](https://makersuite.google.com/app/apikey))
+- Google Gemini API key
 
 ### Installation
 
 1. **Clone the repository**
    ```bash
    git clone <repository-url>
-   cd smart-task-planner
+   cd smartPlanner
    ```
 
 2. **Install dependencies**
@@ -49,7 +49,7 @@ An AI-powered task planning application that breaks down your goals into actiona
    DATABASE_URL="file:./dev.db"
    ```
    
-   **Get your free Gemini API key:** Visit [Google AI Studio](https://makersuite.google.com/app/apikey)
+   
 
 4. **Initialize the database**
    ```bash
@@ -65,7 +65,7 @@ An AI-powered task planning application that breaks down your goals into actiona
    
    Navigate to [http://localhost:3000](http://localhost:3000)
 
-## 📖 Usage
+## Usage
 
 ### Creating a Task Plan
 
@@ -88,7 +88,7 @@ An AI-powered task planning application that breaks down your goals into actiona
 3. Update task statuses as you make progress
 4. Delete plans you no longer need
 
-## 🏗️ Architecture
+## Architecture
 
 ### Tech Stack
 
@@ -188,7 +188,7 @@ Update a task's status.
 }
 ```
 
-## 🧠 AI Prompting Strategy
+## AI Prompting Strategy
 
 The application uses a carefully crafted prompt to ensure high-quality task breakdowns:
 
@@ -208,7 +208,7 @@ The application uses a carefully crafted prompt to ensure high-quality task brea
 - **Loading States**: Clear feedback during AI generation
 - **Error Handling**: User-friendly error messages
 
-## 📦 Scripts
+## Scripts
 
 ```bash
 # Development
@@ -223,7 +223,7 @@ pnpm prisma studio       # Open database GUI
 pnpm prisma generate     # Generate Prisma client
 ```
 
-## 🔒 Environment Variables
+## Environment Variables
 
 | Variable | Description | Required |
 |----------|-------------|----------|
@@ -245,9 +245,6 @@ pnpm prisma generate     # Generate Prisma client
 
 Contributions are welcome! Please feel free to submit a Pull Request.
 
-## 📄 License
-
-This project is licensed under the MIT License.
 
 ## 🙏 Acknowledgments
 
